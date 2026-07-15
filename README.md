@@ -1,26 +1,32 @@
-# 👩‍🎓 Users Directory — React Component 
+<div align="center">
 
-A simple React application that displays a directory of user profiles using **reusable functional components** and the `.map()` method to render dynamic data.
+# 👩‍🎓 Users Directory
+
+A React application that displays a directory of user profiles using reusable functional components and dynamic data rendering.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+</div>
+
+---
+
+## 🔗 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://user-directory-two-iota.vercel.app/)
 
 ---
 
 ## 📌 Project Overview
 
-This project was built as a React practice assignment to demonstrate:
-- Creating **functional components**
-- Passing and using **props**
+This project demonstrates:
 - Rendering lists of data with **`data.map()`**
+- Writing **JSX/HTML** directly inside JavaScript logic
 - Working with **local images** (imported assets)
-- Basic **event handling** (`onClick`)
 - Styling components with **CSS**
-
----
-
-## 🚀 Tech Stack
-
-- **React** (Vite)
-- **JavaScript (JSX)**
-- **CSS**
 
 ---
 
@@ -56,8 +62,8 @@ react-components/
 ## 🧠 How It Works
 
 1. A `data` array holds placeholder user information (name, email, phone, university, image).
-2. The `Cards` component is a **reusable function component** that receives user details as `props` and displays them.
-3. `data.map()` loops through the array and renders a `Cards` component for every user.
+2. `data.map()` loops through the array and returns HTML/JSX markup for each user directly.
+3. Each user's details (name, email, phone, university, image) are accessed straight from the array item and rendered as a card.
 4. All logic lives inside a single `main.jsx` file, rendered directly using `createRoot().render()`.
 
 ---
@@ -75,6 +81,16 @@ Open the local server link shown in the terminal (usually `http://localhost:5173
 
 ---
 
+## 📚 Resources
+
+[![React Docs](https://img.shields.io/badge/React_Docs-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![Vite Docs](https://img.shields.io/badge/Vite_Docs-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![MDN JavaScript](https://img.shields.io/badge/MDN_JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![MDN CSS](https://img.shields.io/badge/MDN_CSS-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Vercel Docs](https://img.shields.io/badge/Vercel_Docs-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/docs)
+
+---
+
 ## 👤 Author
 
-**Asma Shahzadi**
+Asma Shahzadi
