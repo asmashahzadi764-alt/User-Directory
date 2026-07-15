@@ -133,14 +133,14 @@ createRoot(document.getElementById('root')).render(
     </div>
     <div className="cards-container">
       {data.map((user, index) => (
-        <div className="card" key={index}>
-          <img src={user.image} alt={user.name} className="avatar" />
-          <h3>{user.name}</h3>
-          <p>Email: {user.email}</p>
-          <p>Phone: {user.phone}</p>
-          <p>University: {user.university.name}</p>
-          <button className="view-btn">View Profile</button>
-        </div>
+        <Cards
+          key={index}
+          name={user.name}
+          email={user.email}
+          phone={user.phone}
+          university={user.university.name}
+          image={user.image}
+        />
       ))}
     </div>
   </div>

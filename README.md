@@ -23,9 +23,11 @@ A React application that displays a directory of user profiles using reusable fu
 ## 📌 Project Overview
 
 This project demonstrates:
+- Creating **functional components**
+- Passing and using **props**
 - Rendering lists of data with **`data.map()`**
-- Writing **JSX/HTML** directly inside JavaScript logic
 - Working with **local images** (imported assets)
+- Basic **event handling** (`onClick`)
 - Styling components with **CSS**
 
 ---
@@ -62,8 +64,8 @@ react-components/
 ## 🧠 How It Works
 
 1. A `data` array holds placeholder user information (name, email, phone, university, image).
-2. `data.map()` loops through the array and returns HTML/JSX markup for each user directly.
-3. Each user's details (name, email, phone, university, image) are accessed straight from the array item and rendered as a card.
+2. The `Cards` component is a **reusable function component** that receives user details as `props` and displays them.
+3. `data.map()` loops through the array and renders a `Cards` component for every user.
 4. All logic lives inside a single `main.jsx` file, rendered directly using `createRoot().render()`.
 
 ---
